@@ -9,7 +9,7 @@
 **Entidades:** Psicólogo, Paciente, Consulta, Atendente de Suporte
 
 ### Casos de Uso:
-[[https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-6-psw-2021-1/blob/main/OnPsic_UC.png|alt=Home Page]]
+[[https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-6-psw-2021-1/blob/main/img/casodeuso.jpg|alt=Home Page]]
 
 
 ### Protótipos de Tela:

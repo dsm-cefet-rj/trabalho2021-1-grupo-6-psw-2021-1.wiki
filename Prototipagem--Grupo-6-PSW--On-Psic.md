@@ -8,6 +8,9 @@
 
 **Entidades:** Psicólogo, Paciente, Consulta, Atendente de Suporte
 
+### Casos de Uso:
+
+
 ### Protótipos de Tela:
 
 **Home Page**

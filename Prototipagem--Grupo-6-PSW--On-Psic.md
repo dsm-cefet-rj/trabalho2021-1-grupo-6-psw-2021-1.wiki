@@ -6,3 +6,5 @@
 
 **Processo do Negócio:** Primeiramente, o usuário deverá selecionar o tipo do seu perfil, podendo escolher entre psicólogo e paciente. Ao se registrar como psicólogo, o usuário deverá fornecer informações como nome e sobrenome, o Cadastro Nacional de Psicologia (CNP), área de especialização, tipo de atendimento (presencial, remoto ou ambos), horários de atendimento, região onde atua, valor da consulta e informações de contato. Ao se registrar como paciente, deverá ser informado nome e sobrenome, e-mail e telefone. Após o cadastro, o paciente terá acesso aos perfis de todos os profissionais registrados na plataforma, podendo filtrar os perfis que estejam de acordo com suas necessidades. Ao encontrar o psicólogo ideal, o paciente poderá entrar em contato com o psicólogo para agendar uma consulta.
 
+**Entidades:** Psicólogo, Paciente, Consulta, Atendente de Suporte
+

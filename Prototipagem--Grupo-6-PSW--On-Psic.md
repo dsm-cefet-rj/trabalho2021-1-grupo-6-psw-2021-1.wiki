@@ -16,3 +16,42 @@
 **About us**
 
 [[https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-6-psw-2021-1/blob/main/img/Sobre%20n%C3%B3s.png|alt=Home Page]]
+
+**Cadastro**
+
+[[https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-6-psw-2021-1/blob/main/img/Tela%20de%20cadastro.png|alt=Home Page]]
+
+**Cadastro psicólogo**
+
+[[https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-6-psw-2021-1/blob/main/img/Para%20psicologos.png|alt=Home Page]]
+
+**Tela de login**
+
+[[https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-6-psw-2021-1/blob/main/img/Tela%20de%20Login.png|alt=Home Page]]
+
+
+**Recuperação senha**
+
+[[https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-6-psw-2021-1/blob/main/img/Recupera%C3%A7%C3%A3o%20de%20senha.png|alt=Home Page]]
+
+
+**Paciente logado**
+
+[[https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-6-psw-2021-1/blob/main/img/Paciente%20logado.png|alt=Home Page]]
+
+
+**Psicólogo logado**
+
+[[https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-6-psw-2021-1/blob/main/img/Psic%C3%B3logo%20logado.png|alt=Home Page]]
+
+
+**Monitor de humor-Psicólogo**
+
+[[https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-6-psw-2021-1/blob/main/img/Monitor%20de%20Humor%20-%20Psicologo.png|alt=Home Page]]
+
+
+**Monitor de humor-Paciente**
+
+[[https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-6-psw-2021-1/blob/main/img/Monitor%20de%20Humor%20-%20Paciente.png|alt=Home Page]]
+
+

@@ -19,6 +19,15 @@
 ### Matriz CRUD
 [[https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-6-psw-2021-1/blob/main/img/Matriz_CRUD.jpg|alt=Matriz Crud]]
 
+### Priorização de requisitos:
+**1. Ver perfis:** Permite ao usuário filtrar a lista de perfis de acordo com as suas necessidades, sendo a principal proposta de valor da plataforma.
+**2. Contatar Paciente/Psicólogo:** Após ser encontrado o profissional, pacientes e psicólogos poderão se comunicar pela plataforma.
+**3. Agendar consulta:**A plataforma permite aos usuários marcarem as suas consultas de forma conveniente. 
+**4. Preencher Monitor de humor/Conferir Monitor de humor:** Uma funcionalidade que permite ao paciente facilmente disponibilizar o seu estado mental e emocional ao seu psicólogo.
+**5. Manter Conta:** O cadastro como paciente ou psicólogo e a criação de um perfil é um passo necessário para utilizar a plataforma, onde serão providenciadas informações importantes para serem usadas pelo filtro de perfis.
+ 
+***
+
 ### Protótipos de Tela:
 
 **Home Page**

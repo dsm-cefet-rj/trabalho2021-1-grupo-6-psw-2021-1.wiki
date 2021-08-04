@@ -24,7 +24,7 @@
 
 **2. Contatar Paciente/Psicólogo:** Após ser encontrado o profissional, pacientes e psicólogos poderão se comunicar pela plataforma.
 
-**3. Agendar consulta:**A plataforma permite aos usuários marcarem as suas consultas de forma conveniente. 
+**3. Agendar consulta:** A plataforma permite aos usuários marcarem as suas consultas de forma conveniente. 
 
 **4. Preencher Monitor de humor/Conferir Monitor de humor:** Uma funcionalidade que permite ao paciente facilmente disponibilizar o seu estado mental e emocional ao seu psicólogo.
 

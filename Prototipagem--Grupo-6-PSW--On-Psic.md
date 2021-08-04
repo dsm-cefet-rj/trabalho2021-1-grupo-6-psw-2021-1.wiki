@@ -34,7 +34,7 @@
 **5. Manter Conta:** O cadastro como paciente ou psicólogo e a criação de um perfil é um passo necessário para utilizar a plataforma, onde serão providenciadas informações importantes para serem usadas pelo filtro de perfis.
  
 ***
-https://replit.com/join/trsafrzjsx-edutadashi
+
 
 ### Protótipos de Tela:
 

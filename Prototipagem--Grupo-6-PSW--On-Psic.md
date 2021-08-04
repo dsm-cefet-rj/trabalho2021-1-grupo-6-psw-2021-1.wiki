@@ -16,7 +16,7 @@
 [[https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-6-psw-2021-1/blob/main/img/casodeuso.jpg|alt=Home Page]]
 
 ***
-### MAtriz Perfil x Funcionalidade
+### Matriz Perfil x Funcionalidade
 [[https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-6-psw-2021-1/blob/main/img/matriz_PerfxFunc.jpg|alt=matriz Pefil x Funcionalidade]]
 
 ### Matriz CRUD

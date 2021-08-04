@@ -10,8 +10,12 @@
 
 **Entidades:** Psicólogo, Paciente, Consulta, Monitor de Humor
 
+***
+
 ### Casos de Uso: (16 no total)
 [[https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-6-psw-2021-1/blob/main/img/casodeuso.jpg|alt=Home Page]]
+
+***
 
 
 ### Protótipos de Tela:

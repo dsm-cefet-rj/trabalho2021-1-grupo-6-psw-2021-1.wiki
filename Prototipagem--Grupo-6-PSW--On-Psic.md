@@ -16,7 +16,8 @@
 [[https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-6-psw-2021-1/blob/main/img/casodeuso.jpg|alt=Home Page]]
 
 ***
-
+### Matriz CRUD
+[[https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-6-psw-2021-1/blob/main/img/Matriz_CRUD.jpg|alt=Matriz Crud]]
 
 ### Protótipos de Tela:
 

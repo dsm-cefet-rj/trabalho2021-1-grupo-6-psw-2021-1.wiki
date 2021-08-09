@@ -1,4 +1,4 @@
-# Desepsas
+# Despesas
 Para o cálculo de despesas, consideramos uma equipe de desenvolvimento composta por 4 desenvolvedores Júnior e 1 desenvolvedor pleno. Após a etapa de desenvolvimento de 6 meses, será montado um setor de atendimento composto por 3 atendentes. A equipe de desenvolvimento será mantida para a dar continuidade à expansão do app. Os salários dos funcionários foram estimados utilizando as médias salariais do mercado. Será utilizado um orçamento de R$2000/mês em marketing e divulgação a partir do sétimo mês, data prevista de lançamento do app no mercado. A despesa com a hospedagem do app foi estimada em aproximadamente R$50/mês. Foram contabilizados também os custos com a publicação nas principais lojas de app do mercado. A App Store da Apple cobra 99 USD (aprox. R$520) por ano para manter o app publicado, já a Play Store, da Google, cobra 25 USD uma única vez.
 
 ## Despesas Mensais

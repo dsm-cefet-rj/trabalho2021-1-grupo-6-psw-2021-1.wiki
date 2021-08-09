@@ -379,7 +379,7 @@ As receitas serão 100% provenientes de uma taxa de 20% cobrada sobre as consult
 
 # Tabela Financeira (VPL)
 
-|  Mês  |           Receita          |         VPL Receita        |        Despesas        |      VPL Despesa     |      Fluxo de caixa     |       VPL Final       |
+|  Mês  |           Receita          |         VP Receita        |        Despesas        |      VP Despesa     |      Fluxo de caixa     |       VPL       |
 |:-----:|:--------------------------:|:--------------------------:|:----------------------:|:--------------------:|:-----------------------:|:---------------------:|
 |   0   |  R$                   -    |  R$                   -    |  R$            11,900  |  R$      11,900.00   | -R$         11,900      | -R$  11,900.00        |
 |   1   |  R$                   -    |  R$                   -    |  R$            11,900  |  R$      11,858.00   | -R$         11,900      | -R$  11,858.00        |

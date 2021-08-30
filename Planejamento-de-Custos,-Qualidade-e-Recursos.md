@@ -13,8 +13,9 @@ Cada Falha será mapeado e detalhado em um diagrama de causa e efeito de Ishikaw
 ![image](https://user-images.githubusercontent.com/81327961/131373816-10d4b9d2-60f3-4e8e-8c52-7afa04a20faa.png)
 
 # Recursos
+## Equipe:
+Durante o projeto contaremos com 8 contribuidores, entre gestores e desenvolvedores.
+Na equipe possuímos 4 membros trabalhando como gerentes do projeto e 4 membros trabalhando como desenvolvedores, ambos trabalhando por R$12,50 por hora, 20 horas por semana, estimando um gasto de 1000 reais por mês.
 
-Durante o projeto contaremos com uma equipe de 8 membros, separada entre gestores e desenvolvedores.
-Na equipe de gestores possuímos 4 membros, trabalhando como gerentes do projeto por R$12,50 por hora, 20 horas por semana, estimando um gasto de 1000 reais por mês.
-Já na equipe de desenvolvimento do projeto, nós possuímos 4 membros, entre eles existem 3 desenvolvedores junior e um desenvolvedor pleno, como os gestores, todos ganham R$12,50 por hora de trabalho e trabalham 20 horas por semana, estimando um gasto de 1000 reais por mês
-Enquanto ao equipamento usado no projeto, serão utilizados 8 computadores pessoais, um para cada participante. Estes computadores já estão na posse da equipe e não custarão mais no orçamento do projeto, mas para cobrir despesas com manutenção, internet e energia elétrica, os contribuidores receberão um "auxílio home office".
+## Equipamento:
+Serão utilizados 8 computadores pessoais, um para cada participante. Estes computadores já estão na posse da equipe e não custarão mais no orçamento do projeto, mas para cobrir despesas com manutenção, internet e energia elétrica, os contribuidores receberão um "auxílio home office".

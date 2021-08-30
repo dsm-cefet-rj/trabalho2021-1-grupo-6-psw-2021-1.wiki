@@ -6,7 +6,7 @@ Para a estimativa do orçamento, levantamos as atividaes a serem completadas em 
 
 # Controle de Qualidade
 <p>No último dia de trabalho de cada semana, os desenvolvedores irão realizar testes no código produzido e documentarão os erros encontrados. Já nas grandes entregas, como a entrega front-end e back-end, serão testadas todas as funcionalidades do sistema em conjunto, em busca de falhas e pontos de melhoria.</p>
-<p>A documentação facilitará com que os desenvolvedores saibam tudo o que foi feito na semana e reduzirá o tempo perdido procurando falhas no sistema inteiro sem uma direção específica.</p>
+<p>A documentação facilitará com que os membros da equipe saibam tudo o que foi feito na semana e reduzirá o tempo perdido pelos desenvolvedores procurando falhas no sistema inteiro sem uma direção específica.</p>
 
 # Recursos
 ## Equipe

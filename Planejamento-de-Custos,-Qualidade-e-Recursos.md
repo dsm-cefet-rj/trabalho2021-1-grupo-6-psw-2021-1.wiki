@@ -10,7 +10,7 @@ Para a estimativa do orçamento, levantamos as atividaes a serem completadas em 
 
 # Recursos
 ## Equipe
-Durante o projeto contaremos com 8 contribuintes, entre gestores e desenvolvedores.
+Durante o projeto contaremos com 8 contribuidores, entre gestores e desenvolvedores.
 Na equipe possuímos 4 membros trabalhando como gerentes do projeto e 4 membros trabalhando como desenvolvedores, cada um trabalhando por, respectivamente, R$37,50/hora (8 horas por semana) e R$50/hora (6 horas por semana), levando em conta um salário fixo de R$1200,00 por mês(auxílio incluso).
 
 ## Equipamento

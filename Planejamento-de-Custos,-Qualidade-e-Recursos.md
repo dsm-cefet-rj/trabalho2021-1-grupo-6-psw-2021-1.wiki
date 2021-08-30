@@ -1,5 +1,5 @@
 # Orçamento
-Para a estimativa do orçamento, levantamos as atividaes a serem completadas em cada etapa a partir do cronograma e as organizamos em pacotes de serviço. Após isso foi ultilizada a técnica "bottom-up" para estimar o gasto com cada pacote de serviço e então foram acrescentadas as margens de segurança necessárias para riscos previstos (reserva de contingência) e imprevistos (reservas gerenciais).
+Para a estimativa do orçamento, levantamos as atividaes a serem completadas em cada etapa a partir do cronograma e as organizamos em pacotes de serviço. Após isso foi ultilizada a técnica "bottom-up" para estimar o gasto com cada pacote de serviço e então foram acrescentadas as margens de segurança necessárias para riscos previstos (reserva de contingência) e imprevistos (reservas de gerência).
 
 ## Tabela de Orçamento
 ![orçamento](https://user-images.githubusercontent.com/81327961/131409056-2b6b9479-8401-44ce-83c7-7f4365f7c420.jpg)

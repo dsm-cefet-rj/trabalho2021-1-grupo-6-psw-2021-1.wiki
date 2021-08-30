@@ -5,7 +5,7 @@ Para a estimativa do orçamento, levantamos as atividaes a serem completadas em 
 ![orçamento](https://user-images.githubusercontent.com/81327961/131409056-2b6b9479-8401-44ce-83c7-7f4365f7c420.jpg)
 
 # Controle de Qualidade
-<p>A cada semana a os desenvolvedores irão realizar inspeções, e documentarão o que foi feito e os erros que encontrados no projeto. Serão feitos testes em cada funcionalidade implementada na semana. Já nas grandes entregas, como a entrega front-end e back-end, serão testadas todas as funcionalidades do sistema, em busca de falhas e pontos de melhoria no sistema.</p>
+<p>No último dia de trabalho de cada semana, os desenvolvedores irão realizar testes no código produzido e documentarão os erros encontrados. Já nas grandes entregas, como a entrega front-end e back-end, serão testadas todas as funcionalidades do sistema em conjunto, em busca de falhas e pontos de melhoria.</p>
 <p>A documentação facilitará com que os desenvolvedores saibam tudo o que foi feito e não percam muito tempo procurando falhas no sistema inteiro sem uma direção específica.</p>
 <p>Cada falha será mapeada e detalhada em um diagrama de causa e efeito de Ishikawa, o que facilitará a prevenção e resolução de problemas semelhantes no futuro.</p>
 

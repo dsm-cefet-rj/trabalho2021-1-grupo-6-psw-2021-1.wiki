@@ -2,7 +2,7 @@
 Para a estimativa do orçamento, levantamos as atividaes a serem completadas em cada etapa a partir do cronograma e as organizamos em pacotes de serviço. Após isso foi ultilizada a técnica "bottom-up" para estimar o gasto com cada pacote de serviço e então foram acrescentadas as margens de segurança necessárias para riscos previstos (reserva de contingência) e imprevistos (reservas gerenciais).
 
 ## Tabela de Orçamento
-![orçamento](https://user-images.githubusercontent.com/81327961/131388060-f28e14de-9326-4801-a052-45ef701c9f25.jpg)
+![image](https://user-images.githubusercontent.com/81327961/131390394-d2a538b2-ad6d-4e6f-9211-acaf828b418e.png)
 
 # Controle de Qualidade
 A cada semana a os desenvolvedores irão realizar inspeções, e documentarão o que foi feito e erros que encontrados no projeto e serão feitos testes em cada funcionalidade implementada na semana, já nas grandes entregas, como a entrega front-end e back-end, serão testadas todas as funcionalidades do sistema, em busca de falhas e pontos de melhoria no sistema. 

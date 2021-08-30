@@ -15,7 +15,7 @@ Para a estimativa do orçamento, levantamos as atividaes a serem completadas em 
 # Recursos
 ## Equipe
 Durante o projeto contaremos com 8 contribuintes, entre gestores e desenvolvedores.
-Na equipe possuímos 4 membros trabalhando como gerentes do projeto e 4 membros trabalhando como desenvolvedores, ambos trabalhando por R$12,50 por hora, 20 horas por semana, estimando um gasto de 1000 reais por mês.
+Na equipe possuímos 4 membros trabalhando como gerentes do projeto e 4 membros trabalhando como desenvolvedores, cada um trabalhando por, respectivamente, R$37,50/hora (8 horas por semana) e R$50/hora (6 horas por semana), levando em conta um salário fixo de R$1000, 00 por mês.
 
 ## Equipamento
 Serão utilizados 8 computadores pessoais, um para cada participante. Estes computadores já estão na posse da equipe e não custarão mais no orçamento do projeto, mas para cobrir despesas com manutenção, internet e energia elétrica, os contribuidores receberão um "auxílio home office" no valor de 200 reais por mês.

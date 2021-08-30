@@ -18,8 +18,3 @@ Durante o projeto contaremos com uma equipe de 8 membros, separada entre gestore
 Na equipe de gestores possuímos 4 membros, trabalhando como gerentes do projeto por R$12,50 por hora, 20 horas por semana, estimando um gasto de 1000 reais por mês.
 Já na equipe de desenvolvimento do projeto, nós possuímos 4 membros, entre eles existem 3 desenvolvedores junior e um desenvolvedor pleno, como os gestores, todos ganham R$12,50 por hora de trabalho e trabalham 20 horas por semana, estimando um gasto de 1000 reais por mês
 Enquanto ao equipamento usado no projeto, serão utilizados 8 computadores pessoais, um para cada participante. Estes computadores já estão na posse da equipe e não custarão mais no orçamento do projeto, mas para cobrir despesas com manutenção, internet e energia elétrica, os contribuidores receberão um "auxílio home office".
-
-## Diagrama EAR
-![image](https://user-images.githubusercontent.com/81327961/131386640-3f18b60c-0c0b-4f0b-9192-f7dcf27c9415.png)
-
-

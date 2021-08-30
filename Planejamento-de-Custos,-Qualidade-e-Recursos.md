@@ -1,5 +1,5 @@
 # Tabela de Orçamento
-![orçamento](https://user-images.githubusercontent.com/81327961/131300055-37c778a5-b411-4a19-99e8-ec3283458435.jpg)
+
 
 # Controle de Qualidade
 A cada semana a os desenvolvedores irão realizar inspeções, e documentarão o que foi feito e erros que encontrados no projeto, e também serão feitos testes em cada funcionalidade implementada na semana, já nas grandes entregas, como a entrega Front-End e Back-End, será testado todas as funcionalidades do sistema, em buscando falhas e pontos de melhoria no sistema. 
